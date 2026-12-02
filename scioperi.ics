@@ -8,22 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:449f2a958a7fc464@scioperi-cgsse
-DTSTAMP:20261130T000000Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-SUMMARY:Sciopero: Ministeri - NAZIONALE - MINISTERO DEGLI AFFARI ESTERI E D
- ELLA COOPPERAZIONE INTERNAZIONALE
-DESCRIPTION:data: 30-11-2026\nsettore: Ministeri\nazienda: MINISTERO DEGLI 
- AFFARI ESTERI E DELLA COOPPERAZIONE INTERNAZIONALE\nsindacato: Fpl\nambito
- _geografico: NAZIONALE\nmodalita: intera giornata lavorativa (o per l'inte
- ro turno di lavoro)\ndettagli_link: https://www.cgsse.it/calendario-sciope
- ri/dettaglio-sciopero/383445\nrevocato: false\ndata_iso: 2026-11-30\ndata_
- sort: 2026-11-30\ndata_al_iso: 2026-11-30\ndata_dal_iso: 2026-11-30\n\nFon
- te: https://www.cgsse.it/calendario-scioperi
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:122feffebc3eb682@scioperi-cgsse
 DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20261204
