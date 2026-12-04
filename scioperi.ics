@@ -114,6 +114,21 @@ DESCRIPTION:data: 11-12-2026\nsettore: Servizio sanitario nazionale\naziend
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:3e8f0dc5771666f3@scioperi-cgsse
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Sciopero: Servizio sanitario nazionale - PIEMONTE - H2H DIGITAL SOL
+ UTION
+DESCRIPTION:data: 14-12-2026\nsettore: Servizio sanitario nazionale\naziend
+ a: H2H DIGITAL SOLUTION\nsindacato: Filcams Cgil\nambito_geografico: PIEMO
+ NTE\nmodalita: intera giornata\ndettagli_link: https://www.cgsse.it/calend
+ ario-scioperi/dettaglio-sciopero/383739\nrevocato: false\ndata_iso: 2026-1
+ 2-14\ndata_sort: 2026-12-14\ndata_al_iso: 2026-12-14\ndata_dal_iso: 2026-1
+ 2-14\n\nFonte: https://www.cgsse.it/calendario-scioperi
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:5abf5a2f673ee2ad@scioperi-cgsse
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261214
@@ -233,6 +248,21 @@ DESCRIPTION:data: 18-12-2026\nsettore: Scuola\nazienda: MIM\nsindacato: La
  /382350\nrevocato: false\ndata_iso: 2026-12-18\ndata_sort: 2026-12-18\ndat
  a_al_iso: 2026-12-18\ndata_dal_iso: 2026-12-18\n\nFonte: https://www.cgsse
  .it/calendario-scioperi
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:56d633a4c671e1e1@scioperi-cgsse
+DTSTAMP:20261219T000000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Sciopero: Vigili del fuoco - NAZIONALE - MINISTERO DELL'INTERNO
+DESCRIPTION:data: 19-12-2026\nsettore: Vigili del fuoco\nazienda: MINISTERO
+  DELL'INTERNO\nsindacato: Conapo\, Fns Cisl\, Confsal Vvf\nambito_geografi
+ co: NAZIONALE\nmodalita: dalle ore 10.00 alle ore 14.00\ndettagli_link: ht
+ tps://www.cgsse.it/calendario-scioperi/dettaglio-sciopero/383766\nrevocato
+ : false\ndata_iso: 2026-12-19\ndata_sort: 2026-12-19\ndata_al_iso: 2026-12
+ -19\ndata_dal_iso: 2026-12-19\n\nFonte: https://www.cgsse.it/calendario-sc
+ ioperi
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
