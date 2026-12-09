@@ -105,12 +105,11 @@ DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Sciopero: Trasporto ferroviario - NAZIONALE - ITALO NTV
 DESCRIPTION:data: 16-12-2026\nsettore: Trasporto ferroviario\nazienda: ITAL
- O NTV\nsindacato: Filt Cgil\, Fit Cisl\, Ugl Ferrovieri\nambito_geografico
- : NAZIONALE\nmodalita: dalle ore 9.01 alle ore 16.59\ndettagli_link: https
- ://www.cgsse.it/calendario-scioperi/dettaglio-sciopero/383477\nrevocato: f
- alse\ndata_iso: 2026-12-16\ndata_sort: 2026-12-16\ndata_al_iso: 2026-12-16
- \ndata_dal_iso: 2026-12-16\n\nFonte: https://www.cgsse.it/calendario-sciop
- eri
+ O NTV\nsindacato: Fast Confsal\nambito_geografico: NAZIONALE\nmodalita: da
+ lle ore 9.01 alle ore 16.59\ndettagli_link: https://www.cgsse.it/calendari
+ o-scioperi/dettaglio-sciopero/383823\nrevocato: false\ndata_iso: 2026-12-1
+ 6\ndata_sort: 2026-12-16\ndata_al_iso: 2026-12-16\ndata_dal_iso: 2026-12-1
+ 6\n\nFonte: https://www.cgsse.it/calendario-scioperi
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
