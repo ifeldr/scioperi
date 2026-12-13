@@ -8,21 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:9904d24b2ca60a3e@scioperi-cgsse
-DTSTAMP:20261211T000000Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-SUMMARY:Sciopero: Servizio sanitario nazionale - MILANO - ASST SANTI PAOLO 
- E CARLO
-DESCRIPTION:data: 11-12-2026\nsettore: Servizio sanitario nazionale\naziend
- a: ASST SANTI PAOLO E CARLO\nsindacato: Rsu\nambito_geografico: MILANO\nmo
- dalita: intera giornata e/o turno di lavoro\ndettagli_link: https://www.cg
- sse.it/calendario-scioperi/dettaglio-sciopero/383455\nrevocato: false\ndat
- a_iso: 2026-12-11\ndata_sort: 2026-12-11\ndata_al_iso: 2026-12-11\ndata_da
- l_iso: 2026-12-11\n\nFonte: https://www.cgsse.it/calendario-scioperi
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:3e8f0dc5771666f3@scioperi-cgsse
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261214
@@ -171,6 +156,51 @@ DESCRIPTION:data: 19-12-2026\nsettore: Vigili del fuoco\nazienda: MINISTERO
  : false\ndata_iso: 2026-12-19\ndata_sort: 2026-12-19\ndata_al_iso: 2026-12
  -19\ndata_dal_iso: 2026-12-19\n\nFonte: https://www.cgsse.it/calendario-sc
  ioperi
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b414a6269e21ff78@scioperi-cgsse
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Sciopero: Servizio sanitario nazionale - ROMA - FONDAZIONE POLICLIN
+ ICO GEMELLI
+DESCRIPTION:data: 21-12-2026\nsettore: Servizio sanitario nazionale\naziend
+ a: FONDAZIONE POLICLINICO GEMELLI\nsindacato: Coina\nambito_geografico: RO
+ MA\nmodalita: dalle ore 00.00 alle ore 24.00 del personale non dirigente\n
+ dettagli_link: https://www.cgsse.it/calendario-scioperi/dettaglio-sciopero
+ /383922\nrevocato: false\ndata_iso: 2026-12-21\ndata_sort: 2026-12-21\ndat
+ a_al_iso: 2026-12-21\ndata_dal_iso: 2026-12-21\n\nFonte: https://www.cgsse
+ .it/calendario-scioperi
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:426aaff8f38032ef@scioperi-cgsse
+DTSTAMP:20270109T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Sciopero: Trasporto merci su rotaia - NAZIONALE - ALTMANN RAIL TRAC
+ TION
+DESCRIPTION:data: 09-01-2027\nsettore: Trasporto merci su rotaia\nazienda: 
+ ALTMANN RAIL TRACTION\nsindacato: Fit Cisl\, Orsa\nambito_geografico: NAZI
+ ONALE\nmodalita: dalle ore 2.01 alle ore 4.00\ndettagli_link: https://www.
+ cgsse.it/calendario-scioperi/dettaglio-sciopero/383913\nrevocato: false\nd
+ ata_iso: 2027-01-09\ndata_sort: 2027-01-09\ndata_al_iso: 2027-01-09\ndata_
+ dal_iso: 2027-01-09\n\nFonte: https://www.cgsse.it/calendario-scioperi
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a9527401c976c0b2@scioperi-cgsse
+DTSTAMP:20270110T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Sciopero: Trasporto ferroviario - NAZIONALE - GRUPPO FSI\, RFI
+DESCRIPTION:data: 10-01-2027\nsettore: Trasporto ferroviario\nazienda: GRUP
+ PO FSI\, RFI\nsindacato: Cobas\nambito_geografico: NAZIONALE\nmodalita: in
+ tera giornata\ndettagli_link: https://www.cgsse.it/calendario-scioperi/det
+ taglio-sciopero/383716\nrevocato: false\ndata_iso: 2027-01-10\ndata_sort: 
+ 2027-01-10\ndata_al_iso: 2027-01-10\ndata_dal_iso: 2027-01-10\n\nFonte: ht
+ tps://www.cgsse.it/calendario-scioperi
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
