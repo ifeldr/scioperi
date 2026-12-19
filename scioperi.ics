@@ -8,36 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:e5fc250459b13519@scioperi-cgsse
-DTSTAMP:20261216T000000Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261218
-SUMMARY:Sciopero: Trasporto ferroviario - NAZIONALE - ITALO NTV
-DESCRIPTION:data: Dal 16-12-2026 al 17-12-2026\nsettore: Trasporto ferrovia
- rio\nazienda: ITALO NTV\nsindacato: Uiltrasporti\nambito_geografico: NAZIO
- NALE\nmodalita: dalle ore 3.00 del 16/12 alle ore 2.00 del 17/12\ndettagli
- _link: https://www.cgsse.it/calendario-scioperi/dettaglio-sciopero/383457\
- nrevocato: false\ndata_dal_iso: 2026-12-16\ndata_al_iso: 2026-12-17\ndata_
- sort: 2026-12-16\n\nFonte: https://www.cgsse.it/calendario-scioperi
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:7cd3f575991a44e8@scioperi-cgsse
-DTSTAMP:20261217T000000Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-SUMMARY:Sciopero: Appalti ferroviari - NAZIONALE - CONSORZIO STABILE IMPERO
- \, GAM\, PS SERVIZI
-DESCRIPTION:data: 17-12-2026\nsettore: Appalti ferroviari\nazienda: CONSORZ
- IO STABILE IMPERO\, GAM\, PS SERVIZI\nsindacato: Filt Cgil\, Fit Cisl\, Ui
- ltrasporti\, Ugl\, Orsa\nambito_geografico: NAZIONALE\nmodalita: astension
- e di mezzo turno per ogni turno di lavoro\ndettagli_link: https://www.cgss
- e.it/calendario-scioperi/dettaglio-sciopero/383453\nrevocato: false\ndata_
- dal_iso: 2026-12-17\ndata_al_iso: 2026-12-17\ndata_sort: 2026-12-17\ndata_
- iso: 2026-12-17\n\nFonte: https://www.cgsse.it/calendario-scioperi
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:07f699d01b644edb@scioperi-cgsse
 DTSTAMP:20261218T000000Z
 DTSTART;VALUE=DATE:20261218
