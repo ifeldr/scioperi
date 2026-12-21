@@ -8,21 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:56d633a4c671e1e1@scioperi-cgsse
-DTSTAMP:20261219T000000Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-SUMMARY:Sciopero: Vigili del fuoco - NAZIONALE - MINISTERO DELL'INTERNO
-DESCRIPTION:data: 19-12-2026\nsettore: Vigili del fuoco\nazienda: MINISTERO
-  DELL'INTERNO\nsindacato: Conapo\, Fns Cisl\, Confsal Vvf\nambito_geografi
- co: NAZIONALE\nmodalita: dalle ore 10.00 alle ore 14.00\ndettagli_link: ht
- tps://www.cgsse.it/calendario-scioperi/dettaglio-sciopero/383766\nrevocato
- : false\ndata_dal_iso: 2026-12-19\ndata_al_iso: 2026-12-19\ndata_sort: 202
- 6-12-19\ndata_iso: 2026-12-19\n\nFonte: https://www.cgsse.it/calendario-sc
- ioperi
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:b414a6269e21ff78@scioperi-cgsse
 DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20261221
